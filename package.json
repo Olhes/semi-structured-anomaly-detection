@@ -1,0 +1,90 @@
+{
+  "name": "semi-estructurado",
+  "displayName": "Semi-estructurado",
+  "description": "Sistema de detección de anomalías estructurales en datos semiestructurados (XML/JSON) basado en el paper 'Busca de Anomalias Estruturais em Dados Semiestruturados'",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.97.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onCommand:semi-estructurado.analyzeCurrent",
+    "onCommand:semi-estructurado.testDatasets",
+    "onCommand:semi-estructurado.evaluatePerformance",
+    "onCommand:semi-estructurado.configure",
+    "onCommand:semi-estructurado.exportResults"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "semi-estructurado.analyzeCurrent",
+        "title": "🔍 Analizar Documento Actual",
+        "category": "Anomalías Estructurales"
+      },
+      {
+        "command": "semi-estructurado.testDatasets",
+        "title": "🧪 Probar con Datasets",
+        "category": "Anomalías Estructurales"
+      },
+      {
+        "command": "semi-estructurado.evaluatePerformance",
+        "title": "📊 Evaluar Rendimiento",
+        "category": "Anomalías Estructurales"
+      },
+      {
+        "command": "semi-estructurado.configure",
+        "title": "⚙️ Configurar Parámetros",
+        "category": "Anomalías Estructurales"
+      },
+      {
+        "command": "semi-estructurado.exportResults",
+        "title": "📋 Exportar Resultados",
+        "category": "Anomalías Estructurales"
+      },
+      {
+        "command": "semi-estructurado.helloWorld",
+        "title": "Hello World (Legacy)"
+      },
+      {
+        "command": "semi-estructurado.calcularJaccard",
+        "title": "🧮 Calcular Coeficiente Jaccard",
+        "category": "Herramientas"
+      },
+      {
+        "command": "semi-estructurado.calcularLevenshtein",
+        "title": "🧮 Calcular Distancia Levenshtein",
+        "category": "Herramientas"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "npm run compile && npm run lint",
+    "lint": "eslint src",
+    "test": "vscode-test"
+  },
+  "devDependencies": {
+    "@types/jsdom": "^21.1.7",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "20.x",
+    "@types/vscode": "^1.97.0",
+    "@typescript-eslint/eslint-plugin": "^8.25.0",
+    "@typescript-eslint/parser": "^8.25.0",
+    "@vscode/test-cli": "^0.0.10",
+    "@vscode/test-electron": "^2.4.1",
+    "eslint": "^9.21.0",
+    "typescript": "^5.7.3"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.0.8",
+    "jsdom": "^26.0.0",
+    "semi-estructurado": "file:"
+  },
+  "author": "",
+  "license": "ISC"
+}

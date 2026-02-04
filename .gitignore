@@ -1,0 +1,8 @@
+.qodo
+node_modules/
+out/
+.vscode-test/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
